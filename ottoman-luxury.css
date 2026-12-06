@@ -1,0 +1,76 @@
+/* OTTOMAN WATER SOLUTIONS — LUXURY DESIGN */
+
+:root {
+  --bg-dark: #171715;
+    --bg-card: #24231f;
+      --bg-card-hover: #302e28;
+        --wine: #9a7952;
+          --crimson: #b18d60;
+            --accent: #d0b58b;
+              --accent-glow: rgba(208,181,139,.2);
+                --text-main: #f1ede5;
+                  --text-muted: #aaa397;
+                    --border: rgba(208,181,139,.2);
+                      --border-accent: rgba(208,181,139,.5);
+                        --font-main: 'Plus Jakarta Sans', sans-serif;
+                        }
+
+                        * {
+                          box-sizing: border-box;
+                          }
+
+                          html {
+                            scroll-behavior: smooth;
+                            }
+
+                            body {
+                              background: #171715;
+                                color: #f1ede5;
+                                  font-family: 'Plus Jakarta Sans', sans-serif;
+                                    -webkit-font-smoothing: antialiased;
+                                    }
+
+                                    ::selection {
+                                      background: #b18d60;
+                                        color: #171715;
+                                        }
+
+                                        a {
+                                          color: inherit;
+                                          }
+
+                                          button,
+                                          input,
+                                          select,
+                                          textarea {
+                                            font: inherit;
+                                            }
+
+                                            button {
+                                              transition: all .3s ease;
+                                              }
+
+                                              button:hover {
+                                                filter: brightness(1.15);
+                                                }
+
+                                                img {
+                                                  max-width: 100%;
+                                                  }
+
+                                                  h1, h2, h3, h4 {
+                                                    color: #eee5d7;
+                                                      letter-spacing: -.035em;
+                                                      }
+
+                                                      p {
+                                                        color: #aaa397;
+                                                          line-height: 1.75;
+                                                          }
+
+                                                          .card,
+                                                          .product-card,
+                                                          .category-card {
+                                                            border-color: rgba(208,181,139,.2);
+                                                              border-radius: 5px;
+                                                              }
